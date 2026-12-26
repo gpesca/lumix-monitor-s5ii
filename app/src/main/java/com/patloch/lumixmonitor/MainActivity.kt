@@ -900,7 +900,7 @@ class MainActivity : AppCompatActivity() {
                     if (!handshakeAttempted) {
                         val deviceName = getCameraDeviceName()
                         Log.d("LUMIX", "Camera device name: '$deviceName'")
-                        val isS5 = deviceName.contains("S5", ignoreCase = true)
+                        val isS5 = deviceName.equals("DC-S5", ignoreCase = true)
 
                         if (isS5) {
                             Log.d("LUMIX", "S5 confirmed, skipping accctrl")
